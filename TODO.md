@@ -1,5 +1,5 @@
 # List of To Do's:
-  >**1. Create migration**s
+  >**1. Create migrations**
    2. Create Tables/Columns
    3. Create Foreign Key assignments
    4. Create Models from Tables/Foreign Key assignments
